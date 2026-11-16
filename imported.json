@@ -600,6 +600,10 @@
       "date": "2026-10-27T17:49:54.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/261199"
     },
+    "1fdfc4b5836e53d4a95d1e00d4b7ad635051803f": {
+      "date": "2026-11-16T21:59:32.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271471"
+    },
     "20011c77423cdfa4851fa7a43cdbd107b1ef4b8b": {
       "date": "2026-11-13T23:58:46.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/caproni/-/merge_requests/1086"
