@@ -2352,6 +2352,10 @@
       "date": "2026-10-20T18:38:46.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/labkit/-/merge_requests/753"
     },
+    "8e03bc7b9dc72c36d6b472c436d06d2021bfe764": {
+      "date": "2026-11-16T21:59:32.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271471"
+    },
     "8e18dfa0474178898758d04600ae5871a98a4047": {
       "date": "2026-10-20T18:56:30.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/7333"
