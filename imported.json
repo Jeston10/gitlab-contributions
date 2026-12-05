@@ -3416,6 +3416,10 @@
       "date": "2026-10-08T23:17:28.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/merge_requests/4370"
     },
+    "ce948f22dfb5420e37e60367c0f0fd4757b41a54": {
+      "date": "2026-12-05T19:19:29.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/260920"
+    },
     "cea8a7a082dafbbc105f7859768ad27aa2180f37": {
       "date": "2026-10-04T19:11:07.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/6782"
