@@ -352,6 +352,10 @@
       "date": "2026-11-25T10:52:28.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/omnibus-gitlab/-/merge_requests/9783"
     },
+    "15e0ca8f2287e426736c40d9a06ad45666d67f91": {
+      "date": "2026-12-07T11:52:27.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/260920"
+    },
     "164e8818f0e09e1bfea9cc12d7c6a87c11f3e2ca": {
       "date": "2026-11-17T18:51:32.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269486"
