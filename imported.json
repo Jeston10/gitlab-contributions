@@ -2164,6 +2164,10 @@
       "date": "2026-10-08T19:38:02.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/ops/registry-conformance/-/merge_requests/341"
     },
+    "7f940605e162d5d5d0ce734d7378dc2763922343": {
+      "date": "2026-12-09T19:30:55.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/279630"
+    },
     "7fbda42b34cce4adb1d1df5806a9d58e2ff2e7f7": {
       "date": "2026-10-09T12:05:45.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/261026"
