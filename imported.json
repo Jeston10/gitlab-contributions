@@ -768,6 +768,10 @@
       "date": "2026-09-13T16:18:02.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/255233"
     },
+    "2b6335ea8c7c0eac1106223a8ce0ff1e04e7f17a": {
+      "date": "2026-12-10T20:31:23.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271471"
+    },
     "2bbcc76f328cff33c66af618aacda1114f30952f": {
       "date": "2026-11-16T21:59:32.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/271471"
