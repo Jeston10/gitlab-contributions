@@ -1752,6 +1752,10 @@
       "date": "2026-09-09T23:36:23.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/ci-cd/runner-tools/grit/-/merge_requests/433"
     },
+    "67fc80248e325399826620ef528a30d2cc8f17c7": {
+      "date": "2026-12-14T12:36:52.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269485"
+    },
     "683253b5643c69377ad2dd80cd4f889d8c97d8cf": {
       "date": "2026-11-13T10:44:04.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/269485"
