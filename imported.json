@@ -1008,6 +1008,10 @@
       "date": "2026-10-17T13:46:00.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/ops/registry-conformance/-/merge_requests/341"
     },
+    "3a247cf66e405b9364002432c8b3c106ca4024ab": {
+      "date": "2026-12-15T10:52:38.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/281416"
+    },
     "3a5b014d5cccadb9b87b9ecc50e3618b3f44aa68": {
       "date": "2026-09-16T10:01:25.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/6782"
