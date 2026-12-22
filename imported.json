@@ -1964,6 +1964,10 @@
       "date": "2026-10-09T23:36:29.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/261284"
     },
+    "700b2f23563795f2ec174a7a15d5b1ade42227c1": {
+      "date": "2026-12-22T11:49:24.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/272878"
+    },
     "705715e144e7b4f8c4a4f12ec9380a24078d5f1f": {
       "date": "2026-09-30T13:44:30.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/257972"
