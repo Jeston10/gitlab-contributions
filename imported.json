@@ -180,6 +180,10 @@
       "date": "2026-12-14T12:16:58.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/280612"
     },
+    "0928e92e1f0182325d0a5469f6663c6deab35889": {
+      "date": "2026-12-22T14:25:42.000+05:30",
+      "mr_url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/281416"
+    },
     "092fb90d2fa0596445db49502bb48ea9364ee951": {
       "date": "2026-09-17T00:25:32.000+05:30",
       "mr_url": "https://gitlab.com/gitlab-org/terraform-provider-gitlab/-/merge_requests/3274"
